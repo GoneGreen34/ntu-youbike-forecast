@@ -1,0 +1,11 @@
+# 網頁（app.py）與即時收集器（step6_live_collector.py）需要的套件。
+# Streamlit Community Cloud 建議選 Python 3.12（見 README「放上網路」）。
+# 收集器的 CSV 模式只用標準庫；GitHub Actions 只另外安裝 tzdata。
+streamlit>=1.50,<2
+pandas>=3.0,<4
+numpy>=2.0,<3
+plotly>=6.0,<8
+folium>=0.17,<1
+streamlit-folium>=0.22,<1
+# zoneinfo 的時區資料（Windows 沒有系統時區資料庫時需要；Linux 上裝了也不影響）
+tzdata>=2024.1

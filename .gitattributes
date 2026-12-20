@@ -1,0 +1,4 @@
+# CSV 一律用 LF 換行（GitHub Actions 的收集器在 Linux 上接著附加）
+*.csv text eol=lf
+# 資料庫是二進位檔，不轉換換行
+*.db binary

@@ -1,0 +1,30 @@
+# 完整資料庫約 200 MB，超過 GitHub 單檔 100 MB 上限；網頁改用 web_data.db
+ntu_youbike.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.tmp
+
+# 作業紀錄不公開
+logs/
+
+# Python 與測試的暫存檔
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# 機密設定（Streamlit secrets）
+.streamlit/secrets.toml
+.env
+
+# 編輯器與系統產生的檔案
+.vscode/
+.idea/
+.claude/
+*.log
+*.bak
+Thumbs.db
+desktop.ini
+.DS_Store

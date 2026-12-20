@@ -1,0 +1,4 @@
+# Streamlit 設定（本機與 Streamlit Community Cloud 都會讀這個檔案）
+[browser]
+# 不回傳使用統計
+gatherUsageStats = false
